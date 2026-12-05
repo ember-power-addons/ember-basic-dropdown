@@ -1,5 +1,10 @@
 # Changelog
 
+
+
+
+
+
 ## Release (2026-11-17)
 
 * ember-basic-dropdown 9.1.0 (minor)
