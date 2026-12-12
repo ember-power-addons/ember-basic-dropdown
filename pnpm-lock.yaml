@@ -232,7 +232,7 @@ importers:
         version: 2.2.1
       '@glint/ember-tsc':
         specifier: ^1.11.6
-        version: 1.14.4(ember-source@7.3.1(@glimmer/component@2.2.1)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
+        version: 1.14.5(ember-source@7.3.1(@glimmer/component@2.2.1)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
       '@glint/template':
         specifier: ^1.9.0
         version: 1.11.1
@@ -392,7 +392,7 @@ importers:
         version: 2.2.1
       '@glint/ember-tsc':
         specifier: ^1.11.6
-        version: 1.14.4(ember-source@7.3.1(@glimmer/component@2.2.1)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
+        version: 1.14.5(ember-source@7.3.1(@glimmer/component@2.2.1)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
       '@glint/template':
         specifier: ^1.9.0
         version: 1.11.1
@@ -1378,8 +1378,21 @@ packages:
       ember-source:
         optional: true
 
+  '@glint/ember-tsc@1.14.5':
+    resolution: {integrity: sha512-e4MAHnN+sYVSFxqEuYhYgoXnqy3d/iTrED1zucVL5CnM1tVhtyjkLuLqbCIumBKyUq6at2yWIh4RjVpE8efMYQ==}
+    hasBin: true
+    peerDependencies:
+      ember-source: '>=3.28.0'
+      typescript: '>=5.6.0'
+    peerDependenciesMeta:
+      ember-source:
+        optional: true
+
   '@glint/template@1.11.1':
     resolution: {integrity: sha512-E6jqIzkgeM0wq0dRHstf0UXx68DSmK+xozh0E6JsorHLdcu+1tDW7T+Espun2zeWjBQxnUH0F6Hn7IF3CmmyGg==}
+
+  '@glint/template@1.11.2':
+    resolution: {integrity: sha512-G4d4ohD3amAXobAwYMha64zf07Vay/EmF2m3VQT9S1bCjewFuS3eGO82dLvQc/F0iMD1XlnfagrXuAvvaM9cGQ==}
 
   '@glint/tsserver-plugin@2.7.17':
     resolution: {integrity: sha512-q1cnNFPTD6xipP5jTGrOLRDGdqtFc+aMwfTxNN5sud5F4VinTEl7x4q7N1BIEhsmerIkUK17WPQn+xTBc+0AeQ==}
@@ -8353,10 +8366,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@glint/ember-tsc@1.14.4(ember-source@7.3.1(@glimmer/component@2.2.1)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)':
+  '@glint/ember-tsc@1.14.5(ember-source@7.3.1(@glimmer/component@2.2.1)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
       '@glimmer/syntax': 0.97.0
-      '@glint/template': 1.11.1
+      '@glint/template': 1.11.2
       '@volar/kit': 2.4.31(typescript@6.0.3)
       '@volar/language-core': 2.4.31
       '@volar/language-server': 2.4.31(typescript@6.0.3)
@@ -8379,6 +8392,8 @@ snapshots:
       - supports-color
 
   '@glint/template@1.11.1': {}
+
+  '@glint/template@1.11.2': {}
 
   '@glint/tsserver-plugin@2.7.17(ember-source@7.3.1(@glimmer/component@2.2.1)(supports-color@10.2.2))(supports-color@10.2.2)':
     dependencies:
