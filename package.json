@@ -100,7 +100,7 @@
     "ember-qunit": "^9.2.0",
     "ember-route-template": "^1.0.3",
     "ember-source": "^7.3.0",
-    "ember-strict-application-resolver": "^0.1.1",
+    "ember-strict-application-resolver": "^0.2.0",
     "ember-template-lint": "^7.9.4",
     "eslint": "^9.39.4",
     "eslint-config-prettier": "^10.1.8",
